@@ -1,0 +1,70 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Center the form on the page */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #1082e6, #0011fe);
+}
+
+/* Form container */
+form {
+  background: hsl(0, 12%, 93%);
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Input fields */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Input focus effect */
+form input:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+}
+
+/* Button styling */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #107532;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Button hover */
+form button:hover {
+  background: #00c6ff;
+}
+
+/* Optional: Add a title */
+form::before {
+  content: "User Account";
+  display: block;
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
